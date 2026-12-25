@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 
-**Charles Tortoe** is an Assistant Research Scientist at the CSIR-Science and Technology Policy Research Institute, Ghana. He supports research scientists on applied research under the Enhancing Aflatoxin Management in Ghana's Maize and Groundnut Value Chains (EAMMAG) project, which aims to strengthen the capacities of value chain actors in managing aflatoxin risk in food and feed.
+**Charles Tortoe** is an Assistant Research Scientist at the CSIR-Science and Technology Policy Research Institute, Ghana. He supports research scientists on applied research under the Enhancing Aflatoxin Management in Ghana's Maize and Groundnut Value Chains (EAMMAG) project, which aims to strengthen the capacities of maize and groundnut value chain actors in managing aflatoxin risk in food and feed.
 
 Charles earned his Master of Philosophy in Agribusiness from the University of Ghana and holds a Bachelor of Science in Agribusiness from the University of Cape Coast, Ghana. His primary research interests focus on the economics of food valuation, sustainable food choices, and sustainable food systems. Through research, he aims to generate rigorous, policy-relevant evidence to improve food systems and consumer welfare in Africa and beyond. 
 
