@@ -9,5 +9,5 @@
 
 main: 
   - title: "CV"
-    "url: /cv/"
+    # url: /cv/
       url: /files/Curriculum^GVitae_Charles Tortoe.pdf
