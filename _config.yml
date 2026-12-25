@@ -27,7 +27,7 @@ author:
   name             : "Charles Tortoe"
   pronouns         : # example: "he/his"  
   bio              : "Charles's primary research interests include food economics and policy."
-  location         : "Cantonments"
+  location         : "Airport Residential Area, Accra, Ghana"
   employer         : "CSIR-STEPRI"
   email            : "tortoec@gmail.com" 
 
@@ -39,6 +39,7 @@ author:
      
 
   # Social media
+  linkedIn        :  "https://www.linkedin.com/in/charles-tortoe/"
  
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
