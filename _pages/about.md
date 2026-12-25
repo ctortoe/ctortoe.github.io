@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "👋Hello there, I'm Charles!"
+title: "Hello!👋Welcome to my personal website."
 excerpt: "About me"
 author_profile: true
 redirect_from: 
